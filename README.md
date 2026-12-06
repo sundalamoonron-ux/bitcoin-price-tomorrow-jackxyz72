@@ -6,9 +6,9 @@
 
 Bitcoin Price Tomorrow: One Number, One Reason — one exact BTC price call for the Binance BTC/USDT daily close at 00:00 UTC on 7 December 2026, plus one sentence of reasoning.
 
-**The call: Bitcoin closes 7 December at $44,300.** The $110B-volume flush to $41,034 washed out leveraged longs, so with the panic low in, buyers defend $43,000 and grind back toward the $44,500 shelf.
+**The call: Bitcoin closes 7 December at $46,000.** The flush to $41,034 washed out leveraged longs, buyers have reclaimed $45,000 at the 24-hour high, and weekend short-covering grinds price to the next round number at $46,000.
 
-Live check (CoinGecko, 2026-12-05 ~20:53 UTC): BTC $43,185, 24h -10.7%, 24h high $48,742 / low $41,034, 24h volume $109.9B, 7d -27.2%, 30d -43.4%.
+Live check (CoinGecko, 2026-12-06 ~12:00 UTC): BTC $45,023, 24h +4.0%, 24h high $45,025 / low $41,034, 24h volume $62.0B.
 
 ## Run it
 
@@ -16,7 +16,7 @@ Live check (CoinGecko, 2026-12-05 ~20:53 UTC): BTC $43,185, 24h -10.7%, 24h high
 python3 main.py
 ```
 
-Writes the call to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Deterministic: two runs are byte-identical (188 chars, gate 1–280).
+Writes the call to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Deterministic: two runs are byte-identical (214 chars, gate 1–280).
 
 ---
 
